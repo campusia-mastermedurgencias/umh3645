@@ -1,0 +1,78 @@
+{
+  "slug": "umh3645",
+  "name": "umh3645",
+  "tagline": "Ámbitos, bases bioéticas y seguridad del paciente en Medicina de Urgencias-Emergencias (UMH 3645)",
+  "description": "Ocho laboratorios interactivos y un simulacro de examen: urgencia y emergencia, cadena de supervivencia, triaje, transporte sanitario, calidad, lectura crítica, bioética y seguridad del paciente. Máster en Medicina de Urgencias-Emergencias de la UMH.",
+  "eyebrow": "UMH 3645 · Máster Universitario en Medicina de Urgencias-Emergencias",
+  "h1": "Decidir bien *cuando no hay tiempo*",
+  "lede": "Ocho laboratorios y un simulacro de examen.",
+  "logo_icon": "shield",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh3645 · Areas, bioethical bases and patient safety in emergency medicine"
+    },
+    "pt": {
+      "title": "umh3645 · Âmbitos, bases bioéticas e segurança do doente em urgência e emergência"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Pedro Zapater Hernández",
+      "orcid": "0000-0001-7927-858X",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Cecilia Magdalena Egoavil Rojas",
+      "orcid": "0000-0003-0166-4901",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Ana Carolina Londoño Ramírez",
+      "orcid": "0000-0002-3702-3789",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Aarón Gutiérrez Pastor",
+      "orcid": "0000-0002-0246-8710",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Concepción Carratalá-Munuera",
+      "orcid": "0000-0002-1303-6294",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Isidro Aguado Sempere",
+      "orcid": "0000-0003-4625-122X",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    }
+  ]
+}
