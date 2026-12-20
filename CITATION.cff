@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "umh3645: laboratorios interactivos de Ámbitos, bases bioéticas y seguridad del paciente en Medicina de Urgencias-Emergencias"
+doi: "10.5281/zenodo.25466118"
 version: "1.0.0"
 license: MIT
 url: "https://campusia-mastermedurgencias.github.io/umh3645/"

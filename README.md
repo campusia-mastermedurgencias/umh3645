@@ -1,5 +1,7 @@
 # umh3645 · Ámbitos, bases bioéticas y seguridad del paciente en Medicina de Urgencias-Emergencias
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25466118.svg)](https://doi.org/10.5281/zenodo.25466118)
+
 Ocho laboratorios interactivos y un simulacro de examen para la asignatura 3645 del Máster Universitario en Medicina de Urgencias-Emergencias (UMH). Un solo fichero (`index.html`) que funciona en el navegador, sin cuenta y sin clave de IA. En español, inglés y portugués.
 
 **Usar la app:** https://campusia-mastermedurgencias.github.io/umh3645/
